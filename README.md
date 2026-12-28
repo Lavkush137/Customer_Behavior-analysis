@@ -1,3 +1,5 @@
+<img width="1920" height="922" alt="Customer_shopping" src="https://github.com/user-attachments/assets/ac884cfd-7610-42fb-bea4-cafb09f28fe0" />
+
 # Customer Behavior Analysis | Python, SQL & Power BI
 
 An end-to-end data analytics project focused on understanding customer purchasing behaviour, identifying revenue patterns, evaluating customer preferences, and generating actionable business recommendations using Python, MySQL and Power BI.
@@ -260,29 +262,6 @@ This analysis helps businesses:
 - Customer segmentation is based on previous purchase counts and defined classification rules.
 - Business recommendations should be validated through additional operational data and experiments.
 
-## Repository Structure
-
-```text
-Customer-Behavior-Analysis/
-│
-├── data/
-│   └── customer_shopping_behavior.csv
-│
-├── python/
-│   └── customer_behavior_analysis.ipynb
-│
-├── sql/
-│   └── customer_analysis.sql
-│
-├── powerbi/
-│   ├── Customer_Behavior_Dashboard.pbix
-│   └── dashboard_preview.png
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── LICENSE
-```
 
 ## Conclusion
 
